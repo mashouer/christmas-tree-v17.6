@@ -1,16 +1,23 @@
-# Christmas Tree v17.6
+# 圣诞树 · 手势与回忆
 
-Grand Luxury Tree v17.6.5 —— 单文件交互圣诞树。
+[打开圣诞树](https://mashouer.github.io/christmas-tree-v17.6/)
 
-- 图片与音乐已内嵌在 `index.html` 中，无需任何外部资源
-- 直接打开 `index.html` 即可运行
-- 在线访问：GitHub Pages（见仓库 About 中的网址）
+基于 [xiazhitian233/christmas-tree-v17.6](https://github.com/xiazhitian233/christmas-tree-v17.6) 的交互圣诞树，保留原版照片与音乐。
 
-## 本地运行
+## 手机使用
 
-```bash
-# 方式一：直接双击 index.html
-# 方式二：起一个本地服务
-python3 -m http.server 8000
-# 然后访问 http://localhost:8000
-```
+- 用手机系统浏览器打开在线地址。iPhone 可使用 Safari，安卓可使用 Chrome。
+- 点击「启用手势」并允许摄像头权限，默认使用前置镜头。
+- 张手散开、握拳聚合、捏合抓取照片；绿色骨架线表示已经检测到手。
+- 底部按钮可直接操作；点击「设置」修改祝福、上传照片与音乐。
+- 手机布局支持竖屏、横屏与安全区域，默认减少粒子数量。
+
+## 电脑使用
+
+电脑打开同一地址，保留侧栏设置。空格聚合、Z 散开、X 抓取照片。
+
+图片与音乐内嵌于 HTML；Three.js、MediaPipe 库与模型需要联网加载。摄像头需要 HTTPS 或 localhost 及浏览器授权。
+
+## 验证范围
+
+已检查 JavaScript 语法、手势逻辑和摄像头释放，并在 Chromium 的手机触屏模拟中验证 320×568、390×844、844×390 的布局与按钮，检查 1440×900 桌面布局。尚未在实体手机上实测摄像头。
